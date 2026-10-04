@@ -1,0 +1,10 @@
+Collecting sqlalchemy
+  Downloading sqlalchemy-2.0.39-cp39-cp39-win_amd64.whl.metadata (9.9 kB)
+Collecting greenlet!=0.4.17 (from sqlalchemy)
+  Downloading greenlet-3.1.1-cp39-cp39-win_amd64.whl.metadata (3.9 kB)
+Requirement already satisfied: typing-extensions>=4.6.0 in e:\anaconda3\envs\bishe\lib\site-packages (from sqlalchemy) (4.12.2)
+Downloading sqlalchemy-2.0.39-cp39-cp39-win_amd64.whl (2.1 MB)
+   ---------------------------------------- 2.1/2.1 MB 4.7 MB/s eta 0:00:00
+Downloading greenlet-3.1.1-cp39-cp39-win_amd64.whl (298 kB)
+Installing collected packages: greenlet, sqlalchemy
+Successfully installed greenlet-3.1.1 sqlalchemy-2.0.39
